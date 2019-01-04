@@ -1,4 +1,4 @@
-Welcome to the HappyZombie wiki!
+Welcome to the Classic Chess Game!
 
 If you have any bugs or feedback, please contact me.
 
